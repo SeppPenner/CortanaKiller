@@ -43,7 +43,7 @@ dotnet build src/CortanaKiller.sln -c Release
 There are no tests, so there is nothing to run with `dotnet test`. A behaviour change is verified
 by starting the published executable and looking at the process list, not at stdout.
 
-- Single target framework `net10.0-windows` in the one project, no multi-targeting.
+- Single target framework `net11.0-windows` in the one project, no multi-targeting.
   `RuntimeIdentifiers` is `win-x64`, but `build-setup-files.bat` publishes without `-r`, so the
   identifier only matters when someone passes it explicitly.
 - All build properties live directly in `CortanaKiller.csproj`. There is **no**
